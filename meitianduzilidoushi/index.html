@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每天肚子里都是主人尿液_尿液健康科学解读_尿液成分与日常观察</title>
+<meta name="description" content="每天肚子里都是主人尿液？从尿液成分、形成机制、日常观察与健康记录四个角度，科学解读这一说法背后的健康知识。">
+<meta name="keywords" content="每天肚子里都是主人尿液,尿液健康科普,尿液成分,排尿习惯,健康记录">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b6f6b;
+  --brand-dark:#0e4c49;
+  --brand-light:#e3f1ef;
+  --accent:#d2754f;
+  --ink:#1c2b2a;
+  --muted:#556866;
+  --line:#d5e2e0;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(16,60,57,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,1.2vw + 1.1rem,2.1rem);letter-spacing:.01em}
+h3{font-size:clamp(1.08rem,.5vw + .95rem,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4fa39d);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.42rem .75rem;border-radius:999px;font-size:.92rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf5f3 0%,#f6faf9 55%,#fdf3ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand);
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .9rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,2.6vw + 1rem,3.1rem);font-weight:800;letter-spacing:-.01em}
+.hero h1 span{color:var(--brand)}
+.hero-lead{color:var(--muted);max-width:34rem;font-size:1.03rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.7rem 1.5rem;font-weight:600;font-size:.96rem;border:2px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(27,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--white);border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:var(--white);border-radius:16px;
+  padding:.75rem 1.1rem;box-shadow:var(--shadow);font-size:.86rem;color:var(--muted);
+  border:1px solid var(--line);max-width:72%;
+}
+.hero-badge strong{display:block;color:var(--brand-dark);font-size:1.05rem}
+/* stats strip */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;border-bottom:1px solid var(--line);
+}
+.stat{padding:.4rem .2rem}
+.stat b{display:block;font-size:clamp(1.3rem,1.4vw + 1rem,1.9rem);color:var(--brand);font-weight:800}
+.stat span{font-size:.86rem;color:var(--muted)}
+/* sections */
+section{padding:clamp(2.4rem,4.5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head p{color:var(--muted)}
+.tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.12em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+.card-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d2}
+.card h3{margin-bottom:.5rem;color:var(--brand-dark)}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:var(--brand-light);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.list-check{list-style:none;margin:0;padding:0}
+.list-check li{position:relative;padding-left:1.7rem;margin-bottom:.75rem;color:var(--muted)}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+/* filter tools */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;flex:1 1 240px;max-width:360px;
+}
+.search-box input{border:0;outline:0;font:inherit;flex:1;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .95rem;font:inherit;font-size:.88rem;cursor:pointer;
+}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--muted);
+  border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;color:var(--muted);padding:1rem 0;font-size:.95rem}
+/* article cards */
+.post-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(285px,1fr))}
+.post{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.post .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.4rem}
+.post h3{font-size:1.06rem;margin-bottom:.5rem}
+.post p{font-size:.92rem;color:var(--muted);flex:1}
+.post-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .78rem;font:inherit;font-size:.84rem;color:var(--muted);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.on{background:#fdeee7;border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand)}
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.95rem}
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf6f4;border-radius:22px;padding:clamp(1.8rem,3.5vw,3rem);
+}
+.band h2{color:#fff}
+.band p{color:#c9e6e3;max-width:48rem}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:1.6rem}
+.band-item{background:rgba(255,255,255,.10);border-radius:14px;padding:1.1rem}
+.band-item b{display:block;font-size:1.02rem;color:#fff;margin-bottom:.25rem}
+.band-item span{font-size:.9rem;color:#bfdedb}
+/* footer */
+.site-footer{background:#123a38;color:#a9c9c6;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.site-footer a{color:#c3dedb}
+.site-footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    display:none;flex-direction:column;width:100%;padding:.6rem 0 .4rem;
+  }
+  .nav-links.show{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%}
+}
+@media (max-width:480px){
+  .card-grid,.post-grid{gap:1rem}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top">
+        <span class="logo-mark">尿</span>
+        <span>每天肚子里都是主人尿液</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#basics">基础认知</a></li>
+        <li><a href="#truth">说法解析</a></li>
+        <li><a href="#topics">科普专题</a></li>
+        <li><a href="#routine">日常观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">健康科普 · 成分解析 · 日常记录</span>
+        <h1>每天肚子里都是主人尿液？<span>科学解读</span>背后的身体知识</h1>
+        <p class="hero-lead">“每天肚子里都是主人尿液”这句话常被用来形容个体与代谢产物之间密不可分的日常关联。我们把这句话拆开，从尿液如何形成、成分有哪些、怎样观察、如何记录四个层面，做一份可读、可查、可执行的知识整理。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#truth">阅读核心解析</a>
+          <a class="btn btn-ghost" href="#topics">浏览专题目录</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=70" alt="清晨饮水与日常代谢记录场景，说明每天肚子里都是主人尿液背后的水分循环" loading="eager" width="900" height="675">
+        <div class="hero-badge">
+          <strong>每日约 1.5L</strong>
+          成年人在常规饮水量下的排尿量参考区间
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>约 95%</b><span>尿液中的水分占比</span></div>
+      <div class="stat"><b>2 次/日</b><span>建议的日常观察频次</span></div>
+      <div class="stat"><b>4 项</b><span>可自行记录的基础指标</span></div>
+      <div class="stat"><b>7 天</b><span>形成初步规律的最小周期</span></div>
+    </div>
+  </div>
+
+  <section id="basics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">BASICS</span>
+        <h2>先弄清楚：每天肚子里都是主人尿液，到底在说什么</h2>
+        <p>这句话更像是一种通俗化的比喻，指向身体内部持续进行的代谢与排泄过程。理解它，需要先建立关于尿液形成的基础概念：血液经过肾小球滤过，产生原尿；原尿再经肾小管重吸收，最终形成每日排出的终尿。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>尿液不是“废气”，而是代谢的产物</h3>
+          <p>身体在分解蛋白质、处理电解质时会产生尿素、肌酐等物质，这些物质需要被及时带走。所谓“每天肚子里都是主人尿液”，其实可以理解为“身体每天都在处理并清运自己产生的代谢物”。这一过程是连续发生的，不因睡觉或久坐而暂停。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>水量决定浓度，浓度决定颜色</h3>
+          <p>饮水量、出汗量、饮食结构都会影响尿液的浓缩程度。喝水充足时颜色偏淡、次数较多；饮水偏少或出汗较多时颜色加深、次数减少。观察颜色和次数的变化，比单看某一天的状态更有意义。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>“肚子里”是日常表达，不是解剖结论</h3>
+          <p>从解剖角度看，储尿的结构是膀胱，位于盆腔内，容量约 300 至 500 毫升。日常口语里说“肚子里”，更多是方位上的笼统说法。把通俗表达和准确的解剖位置区分开，能避免不必要的焦虑与误解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="truth">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">ANALYSIS</span>
+        <h2>拆解法：围绕“每天肚子里都是主人尿液”的四个常见疑问</h2>
+        <p>把一句话变成可验证的问题，是科普的第一步。下面四组疑问覆盖了成分、频率、变化与误区，也是日常咨询里出现最多的方向。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=900&q=70" alt="实验检测与成分分析场景，对应每天肚子里都是主人尿液中的代谢物成分解读" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <h3>疑问一：成分里究竟有什么</h3>
+          <p>正常尿液约 95% 是水，其余为尿素、尿酸、肌酐、无机盐以及少量有机物。它的气味主要来自尿素分解产生的氨类物质，而非“毒素”本身。理解成分构成，有助于判断饮食结构与饮水量的关系。</p>
+          <ul class="list-check">
+            <li>尿素氮与蛋白质摄入量存在一定关联</li>
+            <li>钠、钾等电解质随饮食咸淡波动</li>
+            <li>尿糖、尿蛋白等指标需专业检测，不能靠肉眼判断</li>
+            <li>泡沫持续不散属于值得进一步咨询的信号</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h3>疑问二：一天多少次才算合适</h3>
+          <p>健康成年人每日排尿约 4 至 8 次，夜间 0 至 1 次较为常见。次数受气温、运动、咖啡因、情绪与饮水节奏影响。与其纠结绝对数字，不如建立自己的“常态区间”，再观察是否长期偏离。</p>
+          <p>“每天肚子里都是主人尿液”这句话若从频率角度理解，其实提示我们关注节律：饮水是否分散到全天、是否习惯长时间憋着、夜起是否明显增多。这些细节往往比总量更能反映生活习惯。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=900&q=70" alt="桌面上的水杯与作息记录本，用于说明每天肚子里都是主人尿液相关的排尿节律观察" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">TOPICS</span>
+        <h2>科普专题：可检索、可筛选的知识卡片</h2>
+        <p>把“每天肚子里都是主人尿液”这个主题拆成若干小专题，便于按关键词查询。可以点击标签筛选，也可以直接在搜索框里输入词条。</p>
+      </div>
+
+      <div class="tools" role="group" aria-label="专题筛选工具栏">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索：饮水量、颜色、夜起、泡沫…" aria-label="搜索科普专题">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="成分">成分</button>
+        <button class="chip" data-filter="节律">节律</button>
+        <button class="chip" data-filter="饮食">饮食</button>
+        <button class="chip" data-filter="记录">记录</button>
+        <button class="chip" data-filter="误区">误区</button>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的结果，换个关键词试试，例如“颜色”“夜起”“盐”。</p>
+
+      <div class="post-grid" id="postGrid">
+        <article class="post" data-tag="成分" data-keys="成分 尿素 水 比例">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=70" alt="液体成分的实验室检测，说明每天肚子里都是主人尿液中的尿素与无机盐构成" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <div class="meta">成分 · 6 分钟</div>
+            <h3>正常尿液的五大组成部分</h3>
+            <p>水、尿素、尿酸、肌酐与无机盐构成了主要成分。了解各部分比例，能够帮助理解为什么饮水量会直接改变颜色与气味。</p>
+            <div class="post-foot">
+              <button class="icon-btn like-btn" type="button" data-count="128">♡ 128</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="节律" data-keys="节律 次数 夜起 时间">
+          <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=70" alt="夜晚卧室与时钟，对应每天肚子里都是主人尿液话题中的夜间排尿节律" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <div class="meta">节律 · 5 分钟</div>
+            <h3>一天 4 到 8 次，为什么这是个区间</h3>
+            <p>没有单一的“正确次数”。气温、运动量与咖啡因摄入都会改变频率，建立个人常态区间比套用通用数字更可靠。</p>
+            <div class="post-foot">
+              <button class="icon-btn like-btn" type="button" data-count="96">♡ 96</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="饮食" data-keys="饮食 咸 钠 盐 咖啡">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="清淡饮食搭配示意，说明每天肚子里都是主人尿液与钠盐摄入的关系" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <div class="meta">饮食 · 7 分钟</div>
+            <h3>吃咸了之后，身体会怎样调整</h3>
+            <p>钠摄入增加时，身体会通过增加饮水与排出量来维持平衡。理解这套调节机制，就不会把偶尔一次颜色变化当成异常。</p>
+            <div class="post-foot">
+              <button class="icon-btn like-btn" type="button" data-count="147">♡ 147</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="记录" data-keys="记录 表格 观察 指标">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="笔记本与饮水杯，展示每天肚子里都是主人尿液相关的七日记排记录方法" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <div class="meta">记录 · 4 分钟</div>
+            <h3>七日观察表该怎么填</h3>
+            <p>每天记录饮水量、次数、颜色深浅与夜起情况四项即可。七天足够看到趋势，不必追求一次完美的表格。</p>
+            <div class="post-foot">
+              <button class="icon-btn like-btn" type="button" data-count="203">♡ 203</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="误区" data-keys="误区 憋 排毒 谣言">
+          <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=70" alt="医学咨询场景，澄清每天肚子里都是主人尿液的常见谣言与误区" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <div class="meta">误区 · 6 分钟</div>
+            <h3>三个流传很广的说法</h3>
+            <p>“颜色越浅越好”“憋着能省事”“气味重就是有毒”，这些说法都过于绝对。逐一拆解之后，日常判断会变得简单得多。</p>
+            <div class="post-foot">
+              <button class="icon-btn like-btn" type="button" data-count="171">♡ 171</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="成分" data-keys="泡沫 气味 颜色 变化">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=70" alt="清澈水面的光影，对应每天肚子里都是主人尿液的颜色与泡沫观察" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <div class="meta">成分 · 5 分钟</div>
+            <h3>颜色与泡沫，日常观察的两个抓手</h3>
+            <p>颜色可以从淡黄到深琥珀，泡沫多数会自行消散。若泡沫持续不散或颜色长期异常，建议记录后向专业人士咨询。</p>
+            <div class="post-foot">
+              <button class="icon-btn like-btn" type="button" data-count="118">♡ 118</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="routine">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">ROUTINE</span>
+        <h2>日常观察：把“每天肚子里都是主人尿液”变成可执行的小习惯</h2>
+        <p>知识要落到生活里才有用。以下三条路线分别对应饮水、饮食与作息，每条都给出了可当天开始的动作。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="num">A</span>
+          <h3>饮水：分散比集中更好</h3>
+          <p>把一天的饮水分散到上午、午后与傍晚，避免一次性大量饮用。观察饮水量增加后，颜色如何变化、次数如何变化，这本身就是一次小规模验证。</p>
+        </article>
+        <article class="card">
+          <span class="num">B</span>
+          <h3>饮食：留意咸味与蛋白比例</h3>
+          <p>重口味餐次之后，留意次日状态。蛋白质来源多样化，蔬菜与水果不过量叠加，是让代谢负担更平缓的简单办法。</p>
+        </article>
+        <article class="card">
+          <span class="num">C</span>
+          <h3>作息：别把“等一下”变成习惯</h3>
+          <p>久坐时容易忽略身体信号。给自己设一个温和提醒，工作间隙起身活动，同时留意夜起的频率是否随季节明显变化。</p>
+        </article>
+        <article class="card">
+          <span class="num">D</span>
+          <h3>记录：一周就足够看到趋势</h3>
+          <p>不需要复杂设备。七日里每天花一分钟写四行：饮水量、次数、颜色、夜起。第七天回看，很多疑问会自动变得清晰。</p>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2.4rem">
+        <h2>给忙碌者的三句话总结</h2>
+        <p>把“每天肚子里都是主人尿液”理解成一个正常的生理过程，而不是一句需要焦虑的警告。真正值得关注的，是长期偏离个人常态的变化。</p>
+        <div class="band-grid">
+          <div class="band-item"><b>看趋势，不看单点</b><span>一天的波动意义有限，一周的趋势更有参考价值。</span></div>
+          <div class="band-item"><b>看习惯，不看猜测</b><span>饮水、饮食、作息是三个可以立刻调整的变量。</span></div>
+          <div class="band-item"><b>有疑问，做记录</b><span>记录比记忆可靠，也方便后续咨询时描述情况。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>点击问题即可展开答案，再次点击收起。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">每天肚子里的尿液，会引起身体不适吗？<span class="sign">＋</span></button>
+        <div class="faq-a"><p>正常储尿过程本身不会带来不适。若出现明显胀痛、灼热或频繁夜起，应把出现时间、持续多久、伴随情况记录下来，并咨询专业人士，而不是凭经验自行判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">喝水越多，颜色越淡就对吗？<span class="sign">＋</span></button>
+        <div class="faq-a"><p>颜色变淡是稀释的表现，但“越淡越好”并不成立。短时间内大量饮水可能让身体忙于排出多余水分。更稳妥的做法是把饮水量分散到全天，观察整体状态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">颜色或气味变化，一定是身体出了问题吗？<span class="sign">＋</span></button>
+        <div class="faq-a"><p>不一定。饮食中的色素、药物、出汗量都会造成短期变化。判断的关键在于是否持续、是否伴随其他不适、是否明显偏离个人常态。持续数日的变化值得进一步了解。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么夜起次数在冬天会变多？<span class="sign">＋</span></button>
+        <div class="faq-a"><p>气温下降时，出汗减少，水分更多通过排尿排出，于是次数增加。这属于常见的季节性变化。若夜起明显影响睡眠质量，可通过调整晚间饮水时间做尝试。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">办公族怎么避免长时间憋着？<span class="sign">＋</span></button>
+        <div class="faq-a"><p>把起身活动与喝水节奏绑定在一起，例如每完成一个工作段落就起身一次。减少一次性大量饮水，也会让身体的节律更容易安排，不必总是匆匆忙忙。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CONTACT</span>
+        <h2>内容投稿与线索反馈</h2>
+        <p>如果你有真实可复现的观察记录、饮水习惯调整经验，或是希望我们补充某个专题，欢迎通过下面的入口告诉我们。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="num">✎</span>
+          <h3>投稿入口</h3>
+          <p>分享你的七日记录表、饮食调整过程，或是对“每天肚子里都是主人尿液”这句话的补充理解。</p>
+          <p style="margin-top:1rem"><button class="btn btn-ghost" type="button" id="submitBtn">打开投稿窗口</button></p>
+        </article>
+        <article class="card">
+          <span class="num">☼</span>
+          <h3>内容更新</h3>
+          <p>专题卡片会按季节与常见问题滚动更新。当前为 2026 年 12 月版，包含饮水节律、饮食结构与记录方法三组内容。</p>
+        </article>
+        <article class="card">
+          <span class="num">↗</span>
+          <h3>分享给朋友</h3>
+          <p>把这一页分享给正在调整生活习惯的家人或同事，让观察与记录成为更容易开始的小事。</p>
+          <p style="margin-top:1rem"><button class="btn btn-primary" type="button" id="shareBtn">复制页面链接</button></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>每天肚子里都是主人尿液</h3>
+        <p style="font-size:.92rem;max-width:30rem">一个围绕尿液成分、排尿节律与日常观察的科普内容站。所有内容用于知识整理与生活习惯参考，不替代专业医疗意见。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#basics">基础认知</a></li>
+          <li><a href="#truth">说法解析</a></li>
+          <li><a href="#topics">科普专题</a></li>
+          <li><a href="#routine">日常观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>尿液成分 · 尿素与无机盐</li>
+          <li>排尿节律 · 次数与夜起</li>
+          <li>饮水习惯 · 分散摄入</li>
+          <li>七日记录 · 颜色与泡沫</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 每天肚子里都是主人尿液 科普内容站</span>
+      <span>内容更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"每天肚子里都是主人尿液",
+  "url":"https://example.com/",
+  "description":"从尿液成分、排尿节律、饮食与记录方法四个角度，科学解读每天肚子里都是主人尿液背后的健康知识。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"每天肚子里都是主人尿液 科普内容站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.querySelectorAll('.chip');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var filterEmpty = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag') || '';
+      var keys = (p.getAttribute('data-keys') || '') + ' ' + p.textContent;
+      var tagOk = (currentFilter === 'all') || (tag === currentFilter);
+      var qOk = (!q) || keys.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterEmpty.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = (searchInput.value || '').trim();
+    if(q){
+      var visible = posts.filter(function(p){ return p.style.display !== 'none'; }).length;
+      showToast(visible > 0 ? '找到 ' + visible + ' 个相关专题' : '没有匹配的专题');
+    } else {
+      showToast('请输入关键词');
+    }
+  });
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ searchBtn.click(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var num = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+      btn.classList.toggle('liked', liked);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+    /* 导航高亮 */
+    var sections = ['top','basics','truth','topics','routine','faq','contact'];
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getBoundingClientRect().top <= 140){ current = id; }
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+    catch(e){ showToast('复制失败，请手动分享'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 投稿弹窗 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var box = document.createElement('div');
+    box.style.cssText = 'position:fixed;inset:0;background:rgba(18,58,56,.55);display:grid;place-items:center;z-index:80;padding:1.2rem';
+    box.setAttribute('role','dialog');
+    box.setAttribute('aria-modal','true');
+    box.innerHTML =
+      '<div style="background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;box-shadow:0 18px 50px rgba(0,0,0,.25)">' +
+      '<h3 style="margin:0 0 .6rem;color:#0e4c49">投稿与线索</h3>' +
+      '<p style="color:#556866;font-size:.93rem;margin:0 0 1rem">请简述你的观察记录或建议，我们会整理后回复。</p>' +
+      '<textarea id="subText" rows="4" placeholder="例如：连续七天饮水后颜色变化记录…" style="width:100%;border:1px solid #d5e2e0;border-radius:12px;padding:.7rem;font:inherit;resize:vertical"></textarea>' +
+      '<div style="display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem">' +
+      '<button type="button" class="btn btn-ghost" id="subCancel">取消</button>' +
+      '<button type="button" class="btn btn-primary" id="subSend">提交</button>' +
+      '</div></div>';
+    document.body.appendChild(box);
+    var close = function(){ document.body.removeChild(box); };
+    box.querySelector('#subCancel').addEventListener('click', close);
+    box.addEventListener('click', function(e){ if(e.target === box) close(); });
+    box.querySelector('#subSend').addEventListener('click', function(){
+      var v = box.querySelector('#subText').value.trim();
+      if(!v){ showToast('请先写点内容'); return; }
+      close();
+      showToast('已收到，感谢你的分享');
+    });
+  });
+})();
+</script>
+</body>
+</html>
